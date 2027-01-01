@@ -9,20 +9,40 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="https://kit.fontawesome.com/90a37b294e.js" crossorigin="anonymous"></script>
+  <script src="./js/menu.js" defer></script>
 </head>
+
 <body>
   <header class="site-header site-header--home">
     <div class="container">
       <a class="logo" href="index.html"><span class="logo-mark"></span>Calico Media</a>
       <nav aria-label="Main">
-        <ul class="nav-links">
+        <ul class="nav-links home__nav-links">
           <li><a href="#playbook">Growth playbook</a></li>
           <li><a href="features.html">Features</a></li>
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a class="btn" href="contact.html">Book a demo</a></li>
+          <li><a href="contact.html" class="btn" >Book a demo</a></li>
         </ul>
+        <button class="btn__menu" onclick="openMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+       
+        <div class="modal">
+          <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <div class="modal__links">
+            <a href="#playbook" class="modal__link" onclick="closeMenu()">Growth playbook</a>
+            <a href="features.html" class="modal__link" onclick="closeMenu()">Features</a>
+            <a href="pricing.html" class="modal__link" onclick="closeMenu()">Pricing</a>
+            <a href="about.html" class="modal__link" onclick="closeMenu()">About</a>
+            <a href="contact.html" class="modal__link" onclick="closeMenu()">Contact</a>
+            <a href="contact.html" class="modal__link--primary" onclick="closeMenu()">Book a demo</a>
+          </div>
+        </div>
       </nav>
     </div>
   </header>
@@ -33,7 +53,7 @@
         <div class="hero-text">
           <span class="eyebrow">Growth planning for local businesses</span>
           <h1>Grow your customer base with goals you can actually hit.</h1>
-          <p class="lead">Calico turns &ldquo;we need more customers&rdquo; into a specific, measurable target and a twelve-week plan to reach it. Then it checks in with you every Monday so the plan doesn&rsquo;t end up in a drawer.</p>
+          <p class="hero__lead">Calico turns &ldquo;we need more customers&rdquo; into a specific, measurable target and a twelve-week plan to reach it. Then it checks in with you every Monday so the plan doesn&rsquo;t end up in a drawer.</p>
           <div class="hero-actions">
             <a class="btn" href="contact.html">Book a demo</a>
             <a class="btn btn--ghost" href="features.html">See how it works</a>
@@ -113,24 +133,24 @@
             <img src="images/playbook-reviews.jpg" alt="A customer typing a review on their phone">
             <div class="card-body">
               <span class="card-tag">Reviews</span>
-              <h3>Turn happy customers into new ones</h3>
-              <p>A simple review request after the third visit lifted new enquiries by 18% across the clinics that tried it.</p>
+              <h3 class="card-heading">Turn happy customers into new ones</h3>
+              <p class="card-text">A simple review request after the third visit lifted new enquiries by 18% across the clinics that tried it.</p>
             </div>
           </article>
           <article class="card">
             <img src="images/playbook-referrals.jpg" alt="A group class stretching together in a yoga studio">
             <div class="card-body">
               <span class="card-tag">Referrals</span>
-              <h3>Referral offers people actually use</h3>
-              <p>Why &ldquo;give one, get one&rdquo; beats a discount, and how to ask at the moment customers are happiest.</p>
+              <h3 class="card-heading">Referral offers people actually use</h3>
+              <p class="card-text">Why &ldquo;give one, get one&rdquo; beats a discount, and how to ask at the moment customers are happiest.</p>
             </div>
           </article>
           <article class="card">
             <img src="images/playbook-rebooking.jpg" alt="A customer at the front desk booking her next visit">
             <div class="card-body">
               <span class="card-tag">Retention</span>
-              <h3>Win back the customers you already had</h3>
-              <p>Lapsed customers are the cheapest growth you&rsquo;ll find. A three-message sequence that brings back one in five.</p>
+              <h3 class="card-heading">Win back the customers you already had</h3>
+              <p class="card-text">Lapsed customers are the cheapest growth you&rsquo;ll find. A three-message sequence that brings back one in five.</p>
             </div>
           </article>
         </div>
@@ -142,8 +162,8 @@
         <div class="cta-band">
           <img src="images/team-workshop.jpg" alt="The Calico Media team planning around a whiteboard">
           <div class="cta-body">
-            <h2>Set your first goal with us. It takes 45 minutes.</h2>
-            <a class="btn" href="contact.html">Book a demo</a>
+            <h2 class="cta-heading">Set your first goal with us. It takes 45 minutes.</h2>
+            <a class="btn btn__cta" href="contact.html">Book a demo</a>
           </div>
         </div>
       </div>
